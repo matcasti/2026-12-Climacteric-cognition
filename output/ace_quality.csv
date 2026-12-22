@@ -1,0 +1,3 @@
+battery,n,minimum,median,maximum,n_at_82,domain_correlation
+Full battery,58,45,84.5,100,2,0.345754585291158
+Short battery,51,82,83,97,25,-0.0720125660448989

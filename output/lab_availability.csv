@@ -1,0 +1,4 @@
+variable,median_with,median_without,p
+age,67,68.5,0.251831006780555
+education,4,4,0.687118386870262
+ace_total,84,84,0.586098187277156

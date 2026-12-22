@@ -1,0 +1,447 @@
+---
+title: "Cognitive function, laboratory markers and reproductive history in climacteric and postmenopausal women"
+subtitle: "Results report"
+author: "Matías Castillo-Aguilar"
+date: today
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-depth: 2
+    code-fold: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: setup
+
+## Run every chunk from the project root
+knitr::opts_knit$set(root.dir = normalizePath(".."))
+```
+
+```{r}
+#| label: load
+
+## Load functions, data and results
+source("R/_functions.R")
+load("data/climacteric.RData")
+
+## Sample and data quality
+sample_flow <- fread("data/sample_flow.csv")
+data_checks <- fread("data/data_checks.csv")
+descriptives <- fread("output/descriptives.csv")
+availability <- fread("output/lab_availability.csv")
+ace_quality <- fread("output/ace_quality.csv")
+
+## Main and sensitivity analyses
+associations <- fread("output/associations.csv")
+expected_by_chance <- fread("output/expected_by_chance.csv")
+sensitivity <- fread("output/sensitivity.csv")
+classical <- fread("output/classical.csv")
+
+## Exploratory analyses and focus of the paper
+exploratory <- fread("output/exploratory.csv")
+amylase_checks <- fread("output/amylase_confounders.csv")
+robustness <- fread("output/amylase_robustness.csv")
+focus_checks <- fread("output/focus_checks.csv")
+cortisol_by_year <- fread("output/cortisol_by_year.csv")
+
+## Text for one effect: size, credible interval and pd
+describe <- function(effect) {
+  sprintf(
+    "%s SD, pd = %s",
+    format_ci(effect$beta, effect$beta_low, effect$beta_high),
+    format_pd(effect$pd)
+  )
+}
+
+## Row of results for one measure and one outcome
+find_effect <- function(results, this_predictor, this_outcome) {
+  results[predictor == this_predictor & outcome == this_outcome]
+}
+
+## Values quoted in the text
+total <- associations[outcome == "ace_total"]
+domains <- associations[outcome != "ace_total"]
+amylase <- find_effect(associations, "amylase", "ace_attention")
+amylase_sensitivity <- find_effect(sensitivity, "amylase", "ace_attention")
+amylase_classical <- find_effect(classical, "amylase", "ace_attention")
+
+## ACE-R scores of each battery, and the interaction with cortisol
+short <- ace_quality[battery == "Short battery"]
+full <- ace_quality[battery == "Full battery"]
+cortisol_timing <- exploratory[question == "Timing" & term == "cortisol"]
+```
+
+# Summary
+
+We examined whether laboratory markers and reproductive history relate to cognitive function in `r nrow(climacteric)` women, almost all of them postmenopausal. Every woman with a cognitive assessment was kept, and missing values were handled with multiple imputation. Results are given as effect sizes with the probability of their direction (pd).
+
+The clearest finding concerns amylase. Women with higher amylase scored higher in attention and orientation (`r describe(amylase)`), and this held in every sensitivity analysis. They also tended to score lower in language (`r describe(find_effect(associations, "amylase", "ace_language"))`), and as both effects offset each other, amylase was unrelated to the total score. Effects on the total score of the Addenbrooke's Cognitive Examination Revised (ACE-R) were small; the largest was a lower score after surgical menopause (`r describe(find_effect(associations, "surgical_menopause", "ace_total"))`), with a wide interval. The remaining effects are about as many as chance would produce and should be read as hypotheses.
+
+These results are provisional. All women completed the same ACE-R, but in the `r short$n` who have few other assessments on record (the "short battery", defined in @sec-batteries) the scores have an unusual distribution, so results that depend on them should be read with caution (@sec-quality).
+
+# Data
+
+The data are a REDCap export of phase 4 of the study. @tbl-flow shows how the analytic sample was obtained. One participant appeared twice, and we kept her record with laboratory data. One woman was still menstruating at the time of assessment, so for her the age at last period is her current age. @tbl-codes gives the meaning of the coded variables. Amylase was measured in saliva.
+
+| Variable | Codes |
+|:---------|:------|
+| Type of menopause | 1 = natural, 2 = surgical, 3 = other |
+| Hormone therapy | 1 = never, 2 and 3 = used at some point |
+| Education | 1 = primary, 2 = secondary, 3 = technical, 4 = higher technical, 5 = university, 6 = postgraduate |
+
+: Coded variables. {#tbl-codes}
+
+```{r}
+#| label: tbl-flow
+#| tbl-cap: "Selection of the analytic sample."
+
+knitr::kable(
+  sample_flow,
+  col.names = c("Step", "n")
+)
+```
+
+@tbl-checks lists the values that were corrected or removed during cleaning. The two blood count corrections were confirmed with other values from the same test.
+
+```{r}
+#| label: tbl-checks
+#| tbl-cap: "Values corrected or removed. Variable names are those of the REDCap export."
+
+knitr::kable(
+  data_checks[, !"id"],
+  col.names = c("Variable", "Original", "Final", "Reason")
+)
+```
+
+# Sample characteristics
+
+Women were assessed a median of `r median(climacteric$years_since_menopause, na.rm = TRUE)` years after their last menstrual period, so the sample describes late postmenopause and says little about the menopausal transition itself.
+
+```{r}
+#| label: tbl-descriptives
+#| tbl-cap: "Sample characteristics. Values are median (quartile 1, quartile 3) or n (%). ELISA markers are in the units of the export, which does not state them."
+
+knitr::kable(descriptives)
+```
+
+The blood count is available for every woman, whereas ELISA markers were measured in a subset that changes from one marker to the next. Women with and without estradiol had similar age, education and ACE-R total (@tbl-availability), which gives no sign of a marked selection on these three characteristics.
+
+```{r}
+#| label: tbl-availability
+#| tbl-cap: "Women with and without an estradiol measurement (medians, Mann-Whitney test)."
+
+knitr::kable(
+  availability[, .(
+    c("Age", "Education level (1-6)", "ACE-R total"),
+    median_with,
+    median_without,
+    format_p(p)
+  )],
+  col.names = c("Variable", "With estradiol", "Without estradiol", "p")
+)
+```
+
+## Short and full battery {#sec-batteries}
+
+In this report, battery means the set of assessments recorded for each woman in addition to the ACE-R. It does not refer to the ACE-R itself, which was the same test for all `r nrow(climacteric)` women, with its total and five domains. Every woman also has a blood count, all but one have a reproductive history, and all but two have handgrip strength.
+
+The full battery adds questionnaires on social support (EMAS), depressive symptoms (GDS-15) and physical activity (IPAQ), as well as body composition and physical function tests such as the Timed Up and Go. The `r short$n` women with the short battery lack these assessments, except for one woman who lacks only the EMAS. The groups were defined by this questionnaire: a woman without an EMAS score belongs to the short battery.
+
+@tbl-batteries describes both groups. Women with the short battery were younger, and they include all `r climacteric[age < 60, .N]` women under 60 years. Different ELISA markers were also measured in each group: neurogranin only in the short battery, and cortisol and amylase almost only in the full one. Most women with the short battery were entered in the database in June 2026, from their paper forms, whereas those with the full battery were entered between January and March 2026.
+
+```{r}
+#| label: tbl-batteries
+#| tbl-cap: "Women with the short and the full battery. Values are median (quartile 1, quartile 3) or number of women. The ACE-R was the same in both."
+
+## One column per group
+describe_group <- function(data) {
+  ## Median and quartiles, without decimals
+  quartiles <- function(x) {
+    q <- quantile(x, c(0.5, 0.25, 0.75), na.rm = TRUE)
+    sprintf("%.0f (%.0f, %.0f)", q[1], q[2], q[3])
+  }
+
+  ## Women with a value, as text so that it fits in the same column
+  measured <- function(x) as.character(sum(!is.na(x)))
+
+  ## Rows of the table: who they are, and which assessments they have
+  c(
+    "Women"                                  = nrow(data),
+    "Age (years)"                            = quartiles(data$age),
+    "Youngest and oldest (years)"            = paste(round(range(data$age)), collapse = " to "),
+    "Years since last period"                = quartiles(data$years_since_menopause),
+    "Surgical menopause"                     = sum(data$surgical_menopause, na.rm = TRUE),
+    "Hormone therapy (ever)"                 = sum(data$hormone_therapy, na.rm = TRUE),
+    "ACE-R total"                            = quartiles(data$ace_total),
+    "With ACE-R"                             = measured(data$ace_total),
+    "With blood count"                       = measured(data$hemoglobin),
+    "With depressive symptoms (GDS-15)"      = measured(data$gds),
+    "With estradiol"                         = measured(data$estradiol),
+    "With BDNF"                              = measured(data$bdnf),
+    "With neurogranin"                       = measured(data$neurogranin),
+    "With C-reactive protein"                = measured(data$crp),
+    "With cortisol"                          = measured(data$cortisol),
+    "With amylase"                           = measured(data$amylase)
+  )
+}
+
+## Describe both groups in the same way
+short_women <- describe_group(climacteric[battery == "Short battery"])
+full_women <- describe_group(climacteric[battery == "Full battery"])
+
+## One column per group
+knitr::kable(
+  data.table(names(short_women), short_women, full_women),
+  col.names = c("", "Short battery", "Full battery"),
+  align     = "lrr"
+)
+```
+
+# Quality of the ACE-R scores {#sec-quality}
+
+Although the test was the same, the ACE-R totals of the two groups behave very differently (@fig-battery). In the short battery, `r short$n_at_82` of `r short$n` women scored exactly 82 and none scored lower, while the full battery ranges from `r full$minimum` to `r full$maximum`. The domains that add up to 82 differ from woman to woman, and they are practically unrelated to each other in the short battery (mean correlation `r sprintf("%.2f", short$domain_correlation)`, against `r sprintf("%.2f", full$domain_correlation)` in the full one).
+
+A minimum score of 82 as an entry criterion would explain the absence of lower scores, but it would not by itself explain so many women at exactly that value. The scores were transcribed directly from the assessment forms, so the pattern was already present there. For future measurements, we suggest recording the item-level answers and the evaluator, and having a second person score a random subset of the forms. All women were kept in the main analysis, and @sec-sensitivity repeats it with the full battery only.
+
+![Distribution of the ACE-R total in women with the short and the full battery. All of them completed the same ACE-R; the battery refers to the other assessments.](../figures/fig4-ace-by-battery.png){#fig-battery}
+
+# How the evidence is reported {#sec-evidence}
+
+Results are described by the size of each effect and by how certain its direction is, without a significant or not significant verdict. Each measure was entered in its own Bayesian linear regression, adjusted for age and education, with Student-t errors that reduce the influence of extreme scores. Effects are in standard deviations (SD) of the cognitive score per SD of the measure; surgical menopause and hormone therapy compare yes with no. BDNF, neurogranin, C-reactive protein and the granulocyte-lymphocyte ratio were log-transformed first. The prior of every effect was normal with mean 0 and SD 0.5.
+
+All `r nrow(climacteric)` women enter every model. Missing covariates, laboratory and reproductive values were imputed 50 times by predictive mean matching, and the posterior draws of the 50 datasets were combined. ACE-R scores had no missing values and were not imputed.
+
+For each effect we give the posterior median, its 95% credible interval (CrI), the probability of direction (pd) and the probability that the effect is larger than 0.1 SD in that direction, a size below which we consider it negligible. The pd goes from 0.5, when both signs are equally likely, to 1. It is labeled as follows.
+
+| pd | Label |
+|:---|:------|
+| Below 0.80 | Undetermined |
+| 0.80 to 0.90 | Tendency |
+| 0.90 to 0.95 | Plausible |
+| 0.95 to 0.99 | Probable |
+| 0.99 or more | Very probable |
+
+: Labels for the probability of direction. {#tbl-labels}
+
+These labels describe one effect at a time. With `r nrow(associations)` effects, many reach the lower levels by chance alone, because without any real effect the pd is spread evenly between 0.5 and 1. @tbl-chance compares what we found with that expectation.
+
+```{r}
+#| label: tbl-chance
+#| tbl-cap: "Number of effects that reach each level, and number expected if no measure were related to cognition."
+
+knitr::kable(
+  expected_by_chance,
+  digits    = c(2, 0, 1),
+  col.names = c("pd of at least", "Observed", "Expected by chance")
+)
+```
+
+Up to a pd of 0.90 the count is the one expected by chance, so tendencies and plausible effects cannot be told apart from noise as a group. There is a slight excess above 0.95. An individual effect deserves attention when, besides a high pd, it has a relevant size and is stable across the sensitivity analyses (@sec-sensitivity).
+
+# Global cognition
+
+![Effects on the ACE-R total: posterior median and 95% credible interval, with the pd on the right. The shaded band marks negligible effects (below 0.1 SD). In parentheses, women with an observed value; all models include every woman.](../figures/fig1-ace-total.png){#fig-total}
+
+```{r}
+#| label: tbl-total
+#| tbl-cap: "Effects on the ACE-R total, in SD. Observed: women with a measured value."
+
+knitr::kable(
+  total[, .(
+    block,
+    label,
+    n_observed,
+    format_ci(beta, beta_low, beta_high),
+    format_pd(pd),
+    sprintf("%.2f", p_relevant),
+    evidence
+  )],
+  col.names = c(
+    "Block",
+    "Measure",
+    "Observed",
+    "Effect (95% CrI)",
+    "pd",
+    "P(> 0.1 SD)",
+    "Evidence"
+  )
+)
+```
+
+Most effects on the total score are close to zero. Estradiol is a clear example: its effect was `r describe(find_effect(total, "estradiol", "ace_total"))`, and the probability that it exceeds 0.1 SD is only `r sprintf("%.2f", find_effect(total, "estradiol", "ace_total")$p_relevant)`. The interval therefore allows for a small effect in either direction and makes a large one unlikely.
+
+Surgical menopause has the largest estimate, a plausible reduction of the total score (`r describe(find_effect(total, "surgical_menopause", "ace_total"))`; probability of exceeding 0.1 SD, `r sprintf("%.2f", find_effect(total, "surgical_menopause", "ace_total")$p_relevant)`). It rests on `r sum(climacteric$surgical_menopause, na.rm = TRUE)` women, hence its wide interval. White blood cells and age at menarche show tendencies toward lower scores, both of small size.
+
+![ELISA markers and ACE-R total: observed values with an unadjusted linear fit (95% confidence band).](../figures/fig3-elisa-scatter.png){#fig-scatter}
+
+# Cognitive domains
+
+![Effects on each ACE-R domain, in SD, with the pd. Bold: pd of 0.95 or more.](../figures/fig2-ace-domains.png){#fig-domains}
+
+```{r}
+#| label: tbl-domains
+#| tbl-cap: "Effects on ACE-R domains with a pd of 0.90 or more, ordered by pd."
+
+knitr::kable(
+  domains[pd >= 0.90][order(-pd), .(
+    outcomes[outcome],
+    label,
+    n_observed,
+    format_ci(beta, beta_low, beta_high),
+    format_pd(pd),
+    sprintf("%.2f", p_relevant),
+    evidence
+  )],
+  col.names = c(
+    "Domain",
+    "Measure",
+    "Observed",
+    "Effect (95% CrI)",
+    "pd",
+    "P(> 0.1 SD)",
+    "Evidence"
+  )
+)
+```
+
+Amylase stands out in two domains with opposite signs: higher attention and orientation, and lower language. BDNF and cortisol were related to better visuospatial scores, and cortisol also to better language. More white blood cells and a higher granulocyte-lymphocyte ratio went with lower attention, and the ratio also with lower verbal fluency, although each effect is small.
+
+Amylase was measured in saliva, where it is used as a marker of sympathetic activity.
+
+# Sensitivity analyses {#sec-sensitivity}
+
+We repeated the models with a skeptical prior (SD 0.2, which pulls effects toward zero), with observed data only, and in the women with the full battery only (@tbl-sensitivity).
+
+Both amylase effects were stable. The effect of BDNF on visuospatial scores was not: it went from `r sprintf("%.2f", find_effect(associations, "bdnf", "ace_visuospatial")$beta)` to `r sprintf("%.2f", find_effect(sensitivity[analysis == "Full battery only"], "bdnf", "ace_visuospatial")$beta)` SD in the full battery, so it depends on the ACE-R scores in doubt. The same happened with age at last period and reproductive span. The effects of cortisol became smaller without imputed values, which means that part of their apparent strength comes from the imputation.
+
+The first analysis of these data used least squares with robust standard errors and false discovery rate (FDR) correction, and is kept in `output/classical.csv`. The association between amylase and attention was again the strongest (p = `r format_p(amylase_classical$p)`; FDR-adjusted p = `r format_p(amylase_classical$p_fdr)`).
+
+```{r}
+#| label: tbl-sensitivity
+#| tbl-cap: "Effects with a pd of 0.95 or more in the main analysis, under each sensitivity analysis: effect in SD (pd)."
+
+## Effects shown in the table
+leading <- associations[pd >= 0.95][order(-pd), .(outcome, predictor)]
+
+## Main and sensitivity analyses in a single table
+all_analyses <- rbind(
+  data.table(analysis = "Main", associations),
+  sensitivity
+)
+
+## Keep the order of the analyses, and join effect and pd in one cell
+all_analyses[, analysis := factor(analysis, levels = unique(analysis))]
+all_analyses[, cell := sprintf("%.2f (%s)", beta, format_pd(pd))]
+
+## One row per effect and one column per analysis
+wide <- dcast(
+  all_analyses[leading, on = c("outcome", "predictor")],
+  outcome + label ~ analysis,
+  value.var = "cell",
+  fill      = "Not measured"
+)
+
+## Show the name of the domain instead of its code
+wide[, outcome := outcomes[outcome]]
+
+## The first two columns identify the effect
+knitr::kable(
+  wide,
+  col.names = c("Outcome", "Measure", names(wide)[-(1:2)])
+)
+```
+
+# Exploratory analyses {#sec-exploratory}
+
+After seeing the first results we asked four further questions. They were fixed before looking at their answers, and all `r nrow(exploratory)` effects of the first three are in `output/exploratory.csv`. These analyses use observed data only.
+
+## Does the amylase-attention association hold?
+
+The effect changed little after adding possible confounders to the model (@tbl-amylase). A permutation test, which makes no assumption about the distribution of the scores, gave p = `r format_p(robustness$p_permutation)`, and an ordinal model, which allows for the ceiling of the attention score, gave an odds ratio of `r format_ci(robustness$odds_ratio, robustness$odds_ratio_low, robustness$odds_ratio_high)` per SD of amylase. No single woman explains the result: leaving each one out in turn, the effect was never below `r sprintf("%.2f", robustness$min_beta)` SD nor the pd below `r format_pd(robustness$min_pd)`.
+
+![Amylase and attention after removing the effect of age and education, with linear fit (95% confidence band).](../figures/fig5-amylase-attention.png){#fig-amylase}
+
+```{r}
+#| label: tbl-amylase
+#| tbl-cap: "Effect of amylase on attention, in SD, with additional covariates."
+
+knitr::kable(
+  amylase_checks[, .(
+    check,
+    n,
+    format_ci(beta, beta_low, beta_high),
+    format_pd(pd),
+    sprintf("%.2f", p_relevant)
+  )],
+  col.names = c("Covariates", "n", "Effect (95% CrI)", "pd", "P(> 0.1 SD)")
+)
+```
+
+## Timing, curvature and reproductive history
+
+Of these `r nrow(exploratory)` effects, `r sum(exploratory$pd >= 0.95)` reached a pd of 0.95, when about `r round(0.1 * nrow(exploratory))` would be expected by chance. The most relevant for the climacteric is the interaction between cortisol and time since the last period: with each additional decade, the effect of cortisol on the ACE-R total changed by `r describe(cortisol_timing)` (n = `r cortisol_timing$n`), that is, higher cortisol went with worse cognition the longer the time since menopause. Leaving out one woman at a time, its pd never fell below `r format_pd(robustness$min_pd_cortisol)`. Women who had used hormone therapy had fewer white blood cells. Estradiol showed neither a timing effect nor a curved relationship. All of these are hypotheses for future data.
+
+```{r}
+#| label: tbl-exploratory
+#| tbl-cap: "Exploratory effects with a pd of 0.95 or more, in SD. Timing and time since last period (years_10) are per decade."
+
+knitr::kable(
+  exploratory[pd >= 0.95][order(-pd), .(
+    question,
+    outcome,
+    term,
+    n,
+    format_ci(beta, beta_low, beta_high),
+    format_pd(pd),
+    evidence
+  )],
+  col.names = c("Question", "Outcome", "Term", "n", "Effect (95% CrI)", "pd", "Evidence")
+)
+```
+
+# Proposed focus for the paper {#sec-focus}
+
+We propose to center the paper on whether the relationship between stress markers and cognition depends on the time since menopause. This question joins the three parts of the study, with cognition as the outcome, the climacteric as the condition that changes the relationship, and the laboratory as the exposure. A possible title is "Time since menopause, stress-related biomarkers and cognitive function in postmenopausal women".
+
+The main result would be the interaction between cortisol and time since the last period. Higher cortisol went with better cognition 10 years after the last period (`r describe(cortisol_by_year[years == 10])`), was unrelated to it at 20 years (`r describe(cortisol_by_year[years == 20])`) and went with worse cognition at 30 years (`r describe(cortisol_by_year[years == 30])`), as shown in @fig-cortisol. The interaction kept its direction and a similar size in the women with the full battery, whose ACE-R scores are not in doubt, and after further adjustment (@tbl-focus). Including the interaction between cortisol and age at the same time left its size unchanged with a wider interval, which suggests that it does not only reflect aging, although this sample cannot fully separate the two.
+
+![Effect of cortisol on the ACE-R total by time since the last period, with 95% credible band, adjusted for age and education. The shaded band marks negligible effects (below 0.1 SD), and the marks at the bottom are the women observed.](../figures/fig6-cortisol-by-time.png){#fig-cortisol}
+
+```{r}
+#| label: tbl-focus
+#| tbl-cap: "Checks of the proposed focus, in SD. Interactions are per decade since the last period. All models adjust for age and education."
+
+## Readable names for the terms of the models
+term_labels <- c(
+  "cortisol:years_10" = "Cortisol x time",
+  "amylase"           = "Amylase",
+  "amylase:years_10"  = "Amylase x time"
+)
+
+## One row per model
+knitr::kable(
+  focus_checks[, .(
+    outcomes[outcome],
+    term_labels[term],
+    check,
+    n,
+    format_ci(beta, beta_low, beta_high),
+    format_pd(pd),
+    evidence
+  )],
+  col.names = c("Outcome", "Effect of", "Women and model", "n", "Effect (95% CrI)", "pd", "Evidence")
+)
+```
+
+Amylase would be the second result. Its opposite relationships with attention and language remained after adjustment for the climacteric history, but they did not change with time since the last period, so they complement the main result without being part of it. Estradiol, with an effect close to zero on the total score, would serve as a contrast. Reproductive history would be secondary: the clearest effect in the full battery is that of a longer reproductive span on verbal fluency (`r describe(find_effect(sensitivity[analysis == "Full battery only"], "reproductive_span", "ace_fluency"))`). We do not recommend building the paper on surgical menopause, whose effect weakened to `r describe(find_effect(sensitivity[analysis == "Full battery only"], "surgical_menopause", "ace_total"))` in the full battery.
+
+The interaction came from the exploratory analyses, where `r nrow(exploratory)` effects were examined, and it rests on `r cortisol_timing$n` women. The paper should therefore present it as a hypothesis to be confirmed. The manuscript is laid out along these lines.
+
+# Limitations
+
+The design is cross-sectional, so these associations have no direction. ELISA markers were measured in `r min(total[predictor %in% predictors$predictor[1:6], n_observed])` to `r max(total[predictor %in% predictors$predictor[1:6], n_observed])` women. Imputation keeps the remaining women in the models and assumes that whether a marker was measured depends only on the variables in the imputation model, but it cannot replace measurements that were never made. IL-6, with `r sum(!is.na(climacteric$il6))`, was only described; TNF-α, irisin and nitrite are empty in the export. Time since the last period has no model of its own because, once age is held constant, it carries the same information as age at last period. The main models adjust for age and education only; comorbidities, medication and mood were considered only for the association between amylase and attention.

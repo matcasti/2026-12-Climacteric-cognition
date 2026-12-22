@@ -1,0 +1,283 @@
+analysis,predictor,outcome,n,n_observed,beta,beta_low,beta_high,pd,p_relevant,evidence,max_rhat,divergences,label,block
+Skeptical prior,estradiol,ace_total,109,75,-0.0320619519289496,-0.162325801341668,0.100418839390256,0.684,0.1543,Undetermined,1.0006124725102,0,Estradiol,Laboratory
+Skeptical prior,bdnf,ace_total,109,82,-0.0370365397674656,-0.154385884227103,0.0909089040334858,0.7146,0.1487,Undetermined,1.0078202912126,0,BDNF,Laboratory
+Skeptical prior,neurogranin,ace_total,109,31,-0.0444901026390545,-0.236327001300958,0.15967194670061,0.6929,0.2593,Undetermined,1.00452639237534,0,Neurogranin,Laboratory
+Skeptical prior,crp,ace_total,109,61,0.0495834024821011,-0.0921727025317208,0.193501714050706,0.7606,0.2541,Undetermined,1.00763190060123,0,C-reactive protein,Laboratory
+Skeptical prior,cortisol,ace_total,109,50,0.0336085285672165,-0.0972749488496719,0.167143373263523,0.6931,0.1675,Undetermined,1.00915795588342,0,Cortisol,Laboratory
+Skeptical prior,amylase,ace_total,109,58,-0.0208868672753395,-0.15303589905643,0.122856193877611,0.6178,0.1178,Undetermined,1.01156743073789,0,Amylase,Laboratory
+Skeptical prior,hemoglobin,ace_total,109,109,0.0356861862008356,-0.0814402674022775,0.155292145352044,0.7218,0.1368,Undetermined,1.00582449694754,0,Hemoglobin,Laboratory
+Skeptical prior,wbc,ace_total,109,109,-0.0530439782409421,-0.172471498386019,0.0605236106199687,0.8224,0.2149,Tendency,1.00421822335759,0,White blood cells,Laboratory
+Skeptical prior,glr,ace_total,109,109,-0.0427487588425173,-0.16776872705909,0.0886367714719988,0.731,0.1927,Undetermined,1.00411305221315,0,Granulocyte-lymphocyte ratio,Laboratory
+Skeptical prior,platelets,ace_total,109,109,-0.019518882795779,-0.139951307342875,0.0959703023306622,0.6272,0.0944,Undetermined,1.01216031303435,0,Platelets,Laboratory
+Skeptical prior,age_menarche,ace_total,109,108,-0.0555813144692828,-0.181849192344344,0.0654658347648578,0.8187,0.2401,Tendency,1.00715062057269,0,Age at menarche,Reproductive
+Skeptical prior,age_last_period,ace_total,109,107,0.0125537515950357,-0.112906631801027,0.134967618343097,0.5824,0.0812,Undetermined,1.00730274589272,0,Age at last period,Reproductive
+Skeptical prior,reproductive_span,ace_total,109,107,0.0254362243111912,-0.0982131159978046,0.147136311703617,0.6595,0.1133,Undetermined,1.00532208400437,0,Reproductive span,Reproductive
+Skeptical prior,children,ace_total,109,108,-0.0294263548887971,-0.152703419099753,0.0926306530921849,0.6866,0.1273,Undetermined,1.00747704286323,0,Number of children,Reproductive
+Skeptical prior,surgical_menopause,ace_total,109,108,-0.140594507371796,-0.381515581355486,0.105293349743243,0.8675,0.6284,Tendency,1.0083431246693,0,Surgical menopause,Reproductive
+Skeptical prior,hormone_therapy,ace_total,109,104,0.0241897093394966,-0.217861023407559,0.270714538019571,0.5751,0.2718,Undetermined,1.00394429007511,0,Hormone therapy (ever),Reproductive
+Skeptical prior,estradiol,ace_attention,109,75,0.0194396059961825,-0.188114151848018,0.248245494818656,0.5675,0.2487,Undetermined,1.01187550040204,0,Estradiol,Laboratory
+Skeptical prior,bdnf,ace_attention,109,82,-0.119897913099301,-0.306873725000992,0.0654751483037233,0.8956,0.5811,Tendency,1.00555069284226,0,BDNF,Laboratory
+Skeptical prior,neurogranin,ace_attention,109,31,-0.000346460900019021,-0.257830304102542,0.234581610744666,0.5011,0.2344,Undetermined,1.00280570232243,0,Neurogranin,Laboratory
+Skeptical prior,crp,ace_attention,109,61,0.00275347632940316,-0.211438822986082,0.218380314206391,0.509,0.1904,Undetermined,1.00994105206919,0,C-reactive protein,Laboratory
+Skeptical prior,cortisol,ace_attention,109,50,-0.0834891572682637,-0.282983354146299,0.139071304659485,0.7869,0.438,Undetermined,1.02033278181348,0,Cortisol,Laboratory
+Skeptical prior,amylase,ace_attention,109,58,0.298930890854556,0.0922863512467447,0.4897662466081,0.9985,0.9684,Very probable,1.00652908815731,0,Amylase,Laboratory
+Skeptical prior,hemoglobin,ace_attention,109,109,-0.135334759489723,-0.307204254018802,0.0359705310704127,0.9375,0.6562,Plausible,1.00860257787003,0,Hemoglobin,Laboratory
+Skeptical prior,wbc,ace_attention,109,109,-0.143979423683409,-0.320193725302207,0.0282644359495851,0.9507,0.6992,Probable,1.01014439560499,0,White blood cells,Laboratory
+Skeptical prior,glr,ace_attention,109,109,-0.132181765223763,-0.307914455599947,0.0401090882488031,0.9312,0.6405,Plausible,1.00545120741541,0,Granulocyte-lymphocyte ratio,Laboratory
+Skeptical prior,platelets,ace_attention,109,109,-0.104695212247291,-0.278348166218084,0.070361312418843,0.8755,0.5198,Tendency,1.00774650349264,0,Platelets,Laboratory
+Skeptical prior,age_menarche,ace_attention,109,108,0.137405844698534,-0.0424182093942621,0.309513700385171,0.9334,0.6643,Plausible,1.00690298475101,0,Age at menarche,Reproductive
+Skeptical prior,age_last_period,ace_attention,109,107,-0.0167052042869594,-0.195130767302493,0.159228359054315,0.5741,0.1776,Undetermined,1.00695463112613,0,Age at last period,Reproductive
+Skeptical prior,reproductive_span,ace_attention,109,107,-0.0493132308072438,-0.220878686138225,0.120990511824406,0.7176,0.2817,Undetermined,1.00639897336083,0,Reproductive span,Reproductive
+Skeptical prior,children,ace_attention,109,108,0.113475921592051,-0.0539171810226515,0.279523857572413,0.907,0.5634,Plausible,1.00185706863291,0,Number of children,Reproductive
+Skeptical prior,surgical_menopause,ace_attention,109,108,0.0579594113610402,-0.244706532815044,0.361958271018668,0.6501,0.3928,Undetermined,1.01052617973507,0,Surgical menopause,Reproductive
+Skeptical prior,hormone_therapy,ace_attention,109,104,0.0733186218354904,-0.243677296166395,0.385570096219238,0.6756,0.4307,Undetermined,1.00377370761067,0,Hormone therapy (ever),Reproductive
+Skeptical prior,estradiol,ace_memory,109,75,-0.0406533830765275,-0.223656872184256,0.154786686928985,0.6601,0.2696,Undetermined,1.02299035882912,0,Estradiol,Laboratory
+Skeptical prior,bdnf,ace_memory,109,82,-0.0523837594474692,-0.220569191345331,0.120192367933839,0.7262,0.2886,Undetermined,1.00805001701977,0,BDNF,Laboratory
+Skeptical prior,neurogranin,ace_memory,109,31,-0.0820970667199795,-0.33421079816158,0.15914749357838,0.7544,0.4455,Undetermined,1.01461687112364,0,Neurogranin,Laboratory
+Skeptical prior,crp,ace_memory,109,61,0.0270583125450319,-0.167002191525049,0.224686774234207,0.6082,0.238,Undetermined,1.01180247937683,0,C-reactive protein,Laboratory
+Skeptical prior,cortisol,ace_memory,109,50,-0.032403969208195,-0.216404363946622,0.161224390283466,0.6269,0.2428,Undetermined,1.00792690963224,0,Cortisol,Laboratory
+Skeptical prior,amylase,ace_memory,109,58,0.0596296547902176,-0.119483722345973,0.240886455406214,0.7487,0.3263,Undetermined,1.00588832748135,0,Amylase,Laboratory
+Skeptical prior,hemoglobin,ace_memory,109,109,-0.00063083653614099,-0.165803404193005,0.156811891838695,0.5026,0.1163,Undetermined,1.00712713197494,0,Hemoglobin,Laboratory
+Skeptical prior,wbc,ace_memory,109,109,-0.0092857286186367,-0.171128254796114,0.147357691220817,0.5439,0.1375,Undetermined,1.00542962885418,0,White blood cells,Laboratory
+Skeptical prior,glr,ace_memory,109,109,-0.0217816098945025,-0.184301083064877,0.138966789936841,0.6001,0.1672,Undetermined,1.00210615628382,0,Granulocyte-lymphocyte ratio,Laboratory
+Skeptical prior,platelets,ace_memory,109,109,0.0176216835533365,-0.144712112709276,0.180118845592521,0.5847,0.1534,Undetermined,1.00137851977197,0,Platelets,Laboratory
+Skeptical prior,age_menarche,ace_memory,109,108,-0.0828626082692009,-0.23458178317723,0.0700932816075296,0.8539,0.4132,Tendency,1.00369156797131,0,Age at menarche,Reproductive
+Skeptical prior,age_last_period,ace_memory,109,107,0.00170037197728397,-0.160962447106852,0.162194902441917,0.51,0.1095,Undetermined,1.00458670350364,0,Age at last period,Reproductive
+Skeptical prior,reproductive_span,ace_memory,109,107,0.0215125566515402,-0.141912750255898,0.179215061143298,0.6024,0.1568,Undetermined,1.00380221012047,0,Reproductive span,Reproductive
+Skeptical prior,children,ace_memory,109,108,-0.0487912636509406,-0.201949926011203,0.107023682363738,0.7308,0.2544,Undetermined,1.0084655897578,0,Number of children,Reproductive
+Skeptical prior,surgical_menopause,ace_memory,109,108,-0.0295650775905129,-0.322881085921255,0.257979638676533,0.5827,0.3197,Undetermined,1.00821424551154,0,Surgical menopause,Reproductive
+Skeptical prior,hormone_therapy,ace_memory,109,104,0.011856506990187,-0.285663378595902,0.310856544645552,0.5334,0.2816,Undetermined,1.01056724256649,0,Hormone therapy (ever),Reproductive
+Skeptical prior,estradiol,ace_fluency,109,75,-0.0445980526322849,-0.238647734542765,0.156324583892897,0.6709,0.2926,Undetermined,1.00581934574989,0,Estradiol,Laboratory
+Skeptical prior,bdnf,ace_fluency,109,82,-0.0639079507037537,-0.241763734429841,0.1203035358324,0.7566,0.3427,Undetermined,1.00384466774732,0,BDNF,Laboratory
+Skeptical prior,neurogranin,ace_fluency,109,31,0.00508120281651109,-0.277607788317931,0.272661444982802,0.5146,0.2703,Undetermined,1.01727485956674,0,Neurogranin,Laboratory
+Skeptical prior,crp,ace_fluency,109,61,0.0230506503758351,-0.185505673798942,0.226058881330159,0.5872,0.2227,Undetermined,1.00448644456722,0,C-reactive protein,Laboratory
+Skeptical prior,cortisol,ace_fluency,109,50,-0.0555388905271989,-0.257080064802495,0.149442780475762,0.702,0.3334,Undetermined,1.00244078596795,0,Cortisol,Laboratory
+Skeptical prior,amylase,ace_fluency,109,58,-0.0856541807376257,-0.311004150661766,0.127368758053151,0.7803,0.4561,Undetermined,1.00255564085045,0,Amylase,Laboratory
+Skeptical prior,hemoglobin,ace_fluency,109,109,0.100297201946431,-0.0715996072888608,0.270826423459556,0.8704,0.5016,Tendency,1.00271003845914,0,Hemoglobin,Laboratory
+Skeptical prior,wbc,ace_fluency,109,109,-0.0190566720667173,-0.187818439594525,0.148487354753057,0.5849,0.1747,Undetermined,1.00496900651462,0,White blood cells,Laboratory
+Skeptical prior,glr,ace_fluency,109,109,-0.13849244028889,-0.309865719401823,0.0363516005996415,0.9429,0.6677,Plausible,1.00441104582415,0,Granulocyte-lymphocyte ratio,Laboratory
+Skeptical prior,platelets,ace_fluency,109,109,0.0134980508812435,-0.160252574817978,0.183430392379663,0.5633,0.1544,Undetermined,1.00329184274968,0,Platelets,Laboratory
+Skeptical prior,age_menarche,ace_fluency,109,108,-0.0680250622409098,-0.239096161715647,0.108509041982531,0.7816,0.3543,Undetermined,1.00324161798658,0,Age at menarche,Reproductive
+Skeptical prior,age_last_period,ace_fluency,109,107,0.0422615113499885,-0.123061831719201,0.213623971329785,0.6847,0.2531,Undetermined,1.0030616457993,0,Age at last period,Reproductive
+Skeptical prior,reproductive_span,ace_fluency,109,107,0.0570638921954161,-0.1125428981061,0.227381033139576,0.7541,0.3089,Undetermined,1.00457232778721,0,Reproductive span,Reproductive
+Skeptical prior,children,ace_fluency,109,108,0.100837979127985,-0.0758102814482707,0.268238377814452,0.8753,0.5031,Tendency,1.00791131889491,0,Number of children,Reproductive
+Skeptical prior,surgical_menopause,ace_fluency,109,108,0.00768103302747174,-0.300219265273705,0.307677108532383,0.5214,0.2763,Undetermined,1.01635580634772,0,Surgical menopause,Reproductive
+Skeptical prior,hormone_therapy,ace_fluency,109,104,-0.0619088395613036,-0.374307520555573,0.253276705066929,0.65,0.4057,Undetermined,1.00636597065386,0,Hormone therapy (ever),Reproductive
+Skeptical prior,estradiol,ace_language,109,75,0.0311459659991548,-0.185484361034999,0.232574886570943,0.617,0.2582,Undetermined,1.00884289636744,0,Estradiol,Laboratory
+Skeptical prior,bdnf,ace_language,109,82,0.104691026224859,-0.0837548343698165,0.282857865949455,0.864,0.5175,Tendency,1.00186662126603,0,BDNF,Laboratory
+Skeptical prior,neurogranin,ace_language,109,31,0.00317372147551304,-0.244922497199661,0.225349823006824,0.5095,0.202,Undetermined,1.01065564610746,0,Neurogranin,Laboratory
+Skeptical prior,crp,ace_language,109,61,0.0249065847200259,-0.18238803640196,0.22808977248835,0.5925,0.2442,Undetermined,1.0084831790512,0,C-reactive protein,Laboratory
+Skeptical prior,cortisol,ace_language,109,50,0.203126578496053,-0.0420026028265017,0.427299661818967,0.9423,0.7867,Plausible,1.00583407329737,0,Cortisol,Laboratory
+Skeptical prior,amylase,ace_language,109,58,-0.234632627458115,-0.450121439735185,0.0111614123304283,0.9694,0.8578,Probable,1.00201598863683,0,Amylase,Laboratory
+Skeptical prior,hemoglobin,ace_language,109,109,0.0514692492562962,-0.126959787325753,0.228211197504484,0.7093,0.2942,Undetermined,1.00860589660543,0,Hemoglobin,Laboratory
+Skeptical prior,wbc,ace_language,109,109,0.00109039547178361,-0.170972312483756,0.173216909154203,0.5042,0.1208,Undetermined,1.00349181394622,0,White blood cells,Laboratory
+Skeptical prior,glr,ace_language,109,109,0.0695329132274467,-0.100685936770837,0.238625449302113,0.7841,0.3608,Undetermined,1.0029346795166,0,Granulocyte-lymphocyte ratio,Laboratory
+Skeptical prior,platelets,ace_language,109,109,0.0493528590034614,-0.125436913979508,0.224742236167709,0.7128,0.2745,Undetermined,1.00026170256511,0,Platelets,Laboratory
+Skeptical prior,age_menarche,ace_language,109,108,-0.163523582354289,-0.330261928133857,0.0108677612293204,0.9654,0.7669,Probable,1.01010547243372,0,Age at menarche,Reproductive
+Skeptical prior,age_last_period,ace_language,109,107,-0.0455319332687182,-0.216148217546923,0.133195247347264,0.697,0.2673,Undetermined,1.00426773305548,0,Age at last period,Reproductive
+Skeptical prior,reproductive_span,ace_language,109,107,-0.00794397009025084,-0.183142570934454,0.167269145126782,0.5374,0.1467,Undetermined,1.01008860808119,0,Reproductive span,Reproductive
+Skeptical prior,children,ace_language,109,108,-0.0589442084477221,-0.237433100925788,0.115596412519291,0.7483,0.3187,Undetermined,1.00523767521476,0,Number of children,Reproductive
+Skeptical prior,surgical_menopause,ace_language,109,108,-0.14540998674516,-0.450297022501903,0.172165946470729,0.8184,0.6142,Tendency,1.0039997625983,0,Surgical menopause,Reproductive
+Skeptical prior,hormone_therapy,ace_language,109,104,0.0562509608703432,-0.262118302908923,0.377838761800323,0.6262,0.3989,Undetermined,1.00552116241417,0,Hormone therapy (ever),Reproductive
+Skeptical prior,estradiol,ace_visuospatial,109,75,-0.102105327426948,-0.303074483894968,0.101472056290701,0.8338,0.5075,Tendency,1.00595709992971,0,Estradiol,Laboratory
+Skeptical prior,bdnf,ace_visuospatial,109,82,0.21020247596705,0.0270277125016408,0.384652784549845,0.9887,0.8821,Probable,1.00702160552418,0,BDNF,Laboratory
+Skeptical prior,neurogranin,ace_visuospatial,109,31,-0.0780890385700946,-0.30367410656583,0.161103928510644,0.7474,0.4252,Undetermined,1.0075382807333,0,Neurogranin,Laboratory
+Skeptical prior,crp,ace_visuospatial,109,61,0.0269953113802425,-0.200232967628397,0.251286074543602,0.5876,0.2768,Undetermined,1.00600343879963,0,C-reactive protein,Laboratory
+Skeptical prior,cortisol,ace_visuospatial,109,50,0.18191217610296,-0.0372086420498534,0.379494839454617,0.9499,0.7785,Plausible,1.00309453621123,0,Cortisol,Laboratory
+Skeptical prior,amylase,ace_visuospatial,109,58,0.055886514099999,-0.156329067793699,0.285077331886124,0.6856,0.3559,Undetermined,1.00760605160847,0,Amylase,Laboratory
+Skeptical prior,hemoglobin,ace_visuospatial,109,109,0.0837394145778235,-0.0859686105960633,0.255050217801314,0.8384,0.4258,Tendency,1.00513806284698,0,Hemoglobin,Laboratory
+Skeptical prior,wbc,ace_visuospatial,109,109,0.00533744889178813,-0.166768796697015,0.175205526334973,0.5239,0.139,Undetermined,1.00278366018065,0,White blood cells,Laboratory
+Skeptical prior,glr,ace_visuospatial,109,109,-0.00469305514303275,-0.173906728863334,0.170383347257216,0.5227,0.131,Undetermined,1.00805884187575,0,Granulocyte-lymphocyte ratio,Laboratory
+Skeptical prior,platelets,ace_visuospatial,109,109,0.00880034398126987,-0.173319825722892,0.191865392768385,0.5388,0.1637,Undetermined,1.01015846471906,0,Platelets,Laboratory
+Skeptical prior,age_menarche,ace_visuospatial,109,108,0.00262960757928809,-0.174622764307518,0.180914845246007,0.5113,0.1405,Undetermined,1.01206963899898,0,Age at menarche,Reproductive
+Skeptical prior,age_last_period,ace_visuospatial,109,107,0.149263019448435,-0.0237458731183104,0.319899269473829,0.9571,0.7145,Probable,1.00349967178777,0,Age at last period,Reproductive
+Skeptical prior,reproductive_span,ace_visuospatial,109,107,0.150725142071223,-0.0191721609744693,0.317130566882172,0.9614,0.7183,Probable,1.00811922606127,0,Reproductive span,Reproductive
+Skeptical prior,children,ace_visuospatial,109,108,-0.117163554240797,-0.289048197009775,0.0612911316465717,0.9066,0.5775,Plausible,1.00706014081726,0,Number of children,Reproductive
+Skeptical prior,surgical_menopause,ace_visuospatial,109,108,-0.108944461068194,-0.415981448404377,0.202362220403449,0.7544,0.5221,Undetermined,1.00287476189656,0,Surgical menopause,Reproductive
+Skeptical prior,hormone_therapy,ace_visuospatial,109,104,-0.0113378031039669,-0.330920013290735,0.303100048690009,0.5304,0.2955,Undetermined,1.00352619030558,0,Hormone therapy (ever),Reproductive
+Observed data only,estradiol,ace_total,73,75,-0.0266511435400752,-0.170690828109373,0.119929885237876,0.6485,0.167,Undetermined,0.999346024014746,0,Estradiol,Laboratory
+Observed data only,bdnf,ace_total,79,82,-0.0373740106086041,-0.14876941756387,0.104017662157088,0.7325,0.1595,Undetermined,1.00184125052845,0,BDNF,Laboratory
+Observed data only,neurogranin,ace_total,29,31,0.00910880187418741,-0.126831287026716,0.139557577213673,0.558,0.0855,Undetermined,0.999754340431657,0,Neurogranin,Laboratory
+Observed data only,crp,ace_total,60,61,0.0718181777456427,-0.118076127117445,0.268590213865798,0.778,0.3995,Undetermined,0.999697069634085,0,C-reactive protein,Laboratory
+Observed data only,cortisol,ace_total,50,50,0.0334032535931994,-0.218659585068309,0.324498312591352,0.5995,0.3185,Undetermined,0.999676537692786,0,Cortisol,Laboratory
+Observed data only,amylase,ace_total,58,58,0.0260992732235977,-0.25866617913623,0.320947447573405,0.575,0.3065,Undetermined,1.00003863059575,0,Amylase,Laboratory
+Observed data only,hemoglobin,ace_total,106,109,0.0370433171027193,-0.0874945797582634,0.158569318224701,0.721,0.1685,Undetermined,1.0022143341131,0,Hemoglobin,Laboratory
+Observed data only,wbc,ace_total,106,109,-0.0587696500574517,-0.194016543349674,0.0750802750027854,0.8205,0.2565,Tendency,1.00067688566397,0,White blood cells,Laboratory
+Observed data only,glr,ace_total,106,109,-0.0470139512447378,-0.192718076735606,0.0986383157235821,0.7325,0.25,Undetermined,0.999797569677304,0,Granulocyte-lymphocyte ratio,Laboratory
+Observed data only,platelets,ace_total,106,109,-0.0315068470917975,-0.156169946626177,0.0962687384484326,0.688,0.1325,Undetermined,0.999068866779372,0,Platelets,Laboratory
+Observed data only,age_menarche,ace_total,105,108,-0.0642763631035148,-0.199755814805204,0.0685171180865859,0.856,0.311,Tendency,0.999527439490782,0,Age at menarche,Reproductive
+Observed data only,age_last_period,ace_total,105,107,0.00262360178559961,-0.139462330643837,0.138447133102298,0.5135,0.0895,Undetermined,1.00270625224649,0,Age at last period,Reproductive
+Observed data only,reproductive_span,ace_total,105,107,0.0172184437351591,-0.11315359264801,0.148761305350725,0.608,0.111,Undetermined,0.998737416408659,0,Reproductive span,Reproductive
+Observed data only,children,ace_total,105,108,-0.016461434731783,-0.164478643224719,0.125577258863434,0.589,0.128,Undetermined,0.999521859695488,0,Number of children,Reproductive
+Observed data only,surgical_menopause,ace_total,105,108,-0.194978046970372,-0.5143399348912,0.12805591272158,0.89,0.7355,Tendency,1.00058069137036,0,Surgical menopause,Reproductive
+Observed data only,hormone_therapy,ace_total,101,104,0.0426780666529443,-0.288912979240578,0.38714163163541,0.588,0.3745,Undetermined,1.00143779053798,0,Hormone therapy (ever),Reproductive
+Observed data only,estradiol,ace_attention,73,75,0.114021423221971,-0.104930130458967,0.347359284913158,0.848,0.5515,Tendency,0.998989232768544,0,Estradiol,Laboratory
+Observed data only,bdnf,ace_attention,79,82,-0.140879362679194,-0.358437898058638,0.0782578075583322,0.903,0.6405,Plausible,0.999465187976629,0,BDNF,Laboratory
+Observed data only,neurogranin,ace_attention,29,31,0.140244005177303,-0.1000415738418,0.380864296027496,0.875,0.645,Tendency,0.999273085602753,0,Neurogranin,Laboratory
+Observed data only,crp,ace_attention,60,61,0.0354303312837862,-0.234101560547581,0.327314379855781,0.5975,0.3425,Undetermined,1.0017671964789,0,C-reactive protein,Laboratory
+Observed data only,cortisol,ace_attention,50,50,-0.10375642253012,-0.399800326611224,0.203895349601042,0.7445,0.511,Undetermined,0.999829210316473,0,Cortisol,Laboratory
+Observed data only,amylase,ace_attention,58,58,0.444200217584213,0.177474244309596,0.701866932973773,0.999,0.994,Very probable,0.998512849438164,0,Amylase,Laboratory
+Observed data only,hemoglobin,ace_attention,106,109,-0.145390465265671,-0.343456195194091,0.0494369108749534,0.92,0.6665,Plausible,0.998542871152531,0,Hemoglobin,Laboratory
+Observed data only,wbc,ace_attention,106,109,-0.170537980597904,-0.351227329160299,0.0187074517231033,0.96,0.764,Probable,0.999852511209349,0,White blood cells,Laboratory
+Observed data only,glr,ace_attention,106,109,-0.148090907142588,-0.330436420422361,0.0348495450388332,0.9325,0.683,Plausible,1.00139035774218,0,Granulocyte-lymphocyte ratio,Laboratory
+Observed data only,platelets,ace_attention,106,109,-0.10140476848493,-0.297139637743844,0.0814666531216969,0.856,0.5055,Tendency,1.00074647173691,0,Platelets,Laboratory
+Observed data only,age_menarche,ace_attention,105,108,0.166818674473377,-0.0218077867864516,0.363845873299018,0.9505,0.7465,Probable,0.998112393344993,0,Age at menarche,Reproductive
+Observed data only,age_last_period,ace_attention,105,107,-0.014473686813057,-0.200336422186431,0.191612957434962,0.55,0.1795,Undetermined,1.00068537101758,0,Age at last period,Reproductive
+Observed data only,reproductive_span,ace_attention,105,107,-0.0524932256460341,-0.249600002190472,0.143431394942387,0.6985,0.296,Undetermined,0.998814601051139,0,Reproductive span,Reproductive
+Observed data only,children,ace_attention,105,108,0.103679517382585,-0.0927287355001325,0.306522718370923,0.8535,0.5195,Tendency,1.00039071202048,0,Number of children,Reproductive
+Observed data only,surgical_menopause,ace_attention,105,108,0.118864144857455,-0.34414422459678,0.584866599804005,0.69,0.5205,Undetermined,0.998884449832853,0,Surgical menopause,Reproductive
+Observed data only,hormone_therapy,ace_attention,101,104,0.148468726766408,-0.357106771274221,0.617498143015197,0.711,0.5785,Undetermined,0.999403465647732,0,Hormone therapy (ever),Reproductive
+Observed data only,estradiol,ace_memory,73,75,-0.0504682259010704,-0.249990559093745,0.154602372095012,0.6875,0.318,Undetermined,1.00109741247017,0,Estradiol,Laboratory
+Observed data only,bdnf,ace_memory,79,82,-0.035175804335362,-0.248678035595669,0.177559388355016,0.6385,0.279,Undetermined,1.00087021632628,0,BDNF,Laboratory
+Observed data only,neurogranin,ace_memory,29,31,-0.050549777234627,-0.279875390287539,0.192447447230416,0.6685,0.342,Undetermined,1.00095494668384,0,Neurogranin,Laboratory
+Observed data only,crp,ace_memory,60,61,0.0734463477930594,-0.15479903651605,0.313434741970006,0.7505,0.4155,Undetermined,0.999840734948201,0,C-reactive protein,Laboratory
+Observed data only,cortisol,ace_memory,50,50,-0.0320696968776588,-0.330614702337791,0.267675458259652,0.5875,0.3135,Undetermined,0.99961924094781,0,Cortisol,Laboratory
+Observed data only,amylase,ace_memory,58,58,0.126732465199187,-0.152148708465509,0.424722689381492,0.8,0.5615,Tendency,0.999324124810189,0,Amylase,Laboratory
+Observed data only,hemoglobin,ace_memory,106,109,-0.0108833161585519,-0.18758135196409,0.172346882101826,0.549,0.1645,Undetermined,0.998788557725385,0,Hemoglobin,Laboratory
+Observed data only,wbc,ace_memory,106,109,-0.00787661756224647,-0.190381665117202,0.173417405701784,0.5325,0.1505,Undetermined,0.999596074067942,0,White blood cells,Laboratory
+Observed data only,glr,ace_memory,106,109,-0.0238488705241018,-0.201425850014048,0.158104552640407,0.597,0.2085,Undetermined,1.00018878471888,0,Granulocyte-lymphocyte ratio,Laboratory
+Observed data only,platelets,ace_memory,106,109,0.00508429261012732,-0.170443710421716,0.192278982021352,0.52,0.165,Undetermined,1.00128284159678,0,Platelets,Laboratory
+Observed data only,age_menarche,ace_memory,105,108,-0.106108273131304,-0.268197244946655,0.0601012503037185,0.8955,0.5285,Tendency,0.998782515417406,0,Age at menarche,Reproductive
+Observed data only,age_last_period,ace_memory,105,107,-0.0365113976231096,-0.217100229158919,0.13074190681125,0.657,0.2475,Undetermined,1.00039809510093,0,Age at last period,Reproductive
+Observed data only,reproductive_span,ace_memory,105,107,-0.01314933690832,-0.190920228349678,0.166067735092279,0.5585,0.1565,Undetermined,1.00009605523364,0,Reproductive span,Reproductive
+Observed data only,children,ace_memory,105,108,-0.0293296668217857,-0.202944306452506,0.158308624023865,0.6235,0.218,Undetermined,1.00184795314171,0,Number of children,Reproductive
+Observed data only,surgical_menopause,ace_memory,105,108,0.0156686560561836,-0.389054771839072,0.416911922568576,0.5355,0.342,Undetermined,1.00150094053795,0,Surgical menopause,Reproductive
+Observed data only,hormone_therapy,ace_memory,101,104,-0.00861546576890027,-0.429076025637427,0.418487029090344,0.518,0.3445,Undetermined,0.998802859746283,0,Hormone therapy (ever),Reproductive
+Observed data only,estradiol,ace_fluency,73,75,-0.0863175946822314,-0.306628230092684,0.130379955958283,0.7825,0.4505,Undetermined,1.00096572696383,0,Estradiol,Laboratory
+Observed data only,bdnf,ace_fluency,79,82,-0.0738260627186299,-0.284029539361055,0.14866297615408,0.737,0.4075,Undetermined,1.00024250028171,0,BDNF,Laboratory
+Observed data only,neurogranin,ace_fluency,29,31,0.197084745636077,-0.0726097905246527,0.469632496618929,0.9235,0.769,Plausible,0.99997559417402,0,Neurogranin,Laboratory
+Observed data only,crp,ace_fluency,60,61,0.0567316899581564,-0.198820234475689,0.303289245094789,0.6715,0.363,Undetermined,0.999453008202262,0,C-reactive protein,Laboratory
+Observed data only,cortisol,ace_fluency,50,50,0.0285403447961999,-0.28257496292155,0.347456086849578,0.565,0.3415,Undetermined,1.00054390821443,0,Cortisol,Laboratory
+Observed data only,amylase,ace_fluency,58,58,-0.14419344560567,-0.448326921899916,0.173371185294862,0.809,0.602,Tendency,1.00077765862312,0,Amylase,Laboratory
+Observed data only,hemoglobin,ace_fluency,106,109,0.126368425646103,-0.0497689564873271,0.320613079832775,0.909,0.621,Plausible,0.998243730345314,0,Hemoglobin,Laboratory
+Observed data only,wbc,ace_fluency,106,109,-0.0249184434326257,-0.214897631292343,0.146533453046643,0.6155,0.216,Undetermined,0.998839981653827,0,White blood cells,Laboratory
+Observed data only,glr,ace_fluency,106,109,-0.16452609757447,-0.346713132872659,0.0237837831510467,0.9575,0.7395,Probable,1.00021483248723,0,Granulocyte-lymphocyte ratio,Laboratory
+Observed data only,platelets,ace_fluency,106,109,0.0167389414201885,-0.168737249306902,0.205563530303681,0.5685,0.1855,Undetermined,1.00027591050986,0,Platelets,Laboratory
+Observed data only,age_menarche,ace_fluency,105,108,-0.0825388182772934,-0.277383573656789,0.111932242763908,0.8085,0.4315,Tendency,0.999839247511779,0,Age at menarche,Reproductive
+Observed data only,age_last_period,ace_fluency,105,107,0.0396870241691973,-0.160681482148957,0.237768214181615,0.6515,0.2745,Undetermined,1.000205175274,0,Age at last period,Reproductive
+Observed data only,reproductive_span,ace_fluency,105,107,0.0602420353575257,-0.118992419861527,0.238788210932447,0.728,0.329,Undetermined,0.999097242093156,0,Reproductive span,Reproductive
+Observed data only,children,ace_fluency,105,108,0.129886300368213,-0.0664462933251749,0.326993899975154,0.904,0.622,Plausible,0.999401077128374,0,Number of children,Reproductive
+Observed data only,surgical_menopause,ace_fluency,105,108,0.0265016405997913,-0.38101736298721,0.477422398914951,0.5485,0.373,Undetermined,0.999387536465872,0,Surgical menopause,Reproductive
+Observed data only,hormone_therapy,ace_fluency,101,104,-0.123916637130425,-0.583426670876203,0.382419975299817,0.6975,0.54,Undetermined,0.999465207461437,0,Hormone therapy (ever),Reproductive
+Observed data only,estradiol,ace_language,73,75,0.0280879933139351,-0.198614643227017,0.261484825509945,0.597,0.2775,Undetermined,0.999167421704674,0,Estradiol,Laboratory
+Observed data only,bdnf,ace_language,79,82,0.124668210028475,-0.105308600465864,0.340423885881121,0.8605,0.587,Tendency,0.999197837875036,0,BDNF,Laboratory
+Observed data only,neurogranin,ace_language,29,31,-0.0500107813658918,-0.350997020132051,0.26750168084578,0.6275,0.3985,Undetermined,0.998692342413436,0,Neurogranin,Laboratory
+Observed data only,crp,ace_language,60,61,0.0177678471834025,-0.198978849410446,0.221999302257735,0.5565,0.212,Undetermined,0.998582582982779,0,C-reactive protein,Laboratory
+Observed data only,cortisol,ace_language,50,50,0.16092850945531,-0.0632172804648229,0.407084313107441,0.9235,0.7195,Plausible,1.00093739226254,0,Cortisol,Laboratory
+Observed data only,amylase,ace_language,58,58,-0.251228100117884,-0.47044509221258,-0.0106355118585988,0.98,0.899,Probable,1.00364438236464,0,Amylase,Laboratory
+Observed data only,hemoglobin,ace_language,106,109,0.0550022102338565,-0.140486201263935,0.254183296851433,0.7015,0.326,Undetermined,1.00227741014263,0,Hemoglobin,Laboratory
+Observed data only,wbc,ace_language,106,109,-0.000972664546751026,-0.193574159567613,0.193531540172861,0.506,0.153,Undetermined,1.00050206346335,0,White blood cells,Laboratory
+Observed data only,glr,ace_language,106,109,0.0756468248233814,-0.115179775822941,0.260798308967913,0.7935,0.3885,Undetermined,0.99856352834711,0,Granulocyte-lymphocyte ratio,Laboratory
+Observed data only,platelets,ace_language,106,109,0.0642610012365672,-0.122357382716619,0.259862164799316,0.7505,0.348,Undetermined,0.999590145573094,0,Platelets,Laboratory
+Observed data only,age_menarche,ace_language,105,108,-0.166778574418669,-0.356029597633947,0.0133749777157698,0.9645,0.7585,Probable,0.998838605419854,0,Age at menarche,Reproductive
+Observed data only,age_last_period,ace_language,105,107,-0.0420337748137607,-0.22820951179856,0.151528345881096,0.666,0.286,Undetermined,0.998600317686878,0,Age at last period,Reproductive
+Observed data only,reproductive_span,ace_language,105,107,-0.00351079225242746,-0.186043828903952,0.192402479866521,0.5115,0.143,Undetermined,1.00009048178348,0,Reproductive span,Reproductive
+Observed data only,children,ace_language,105,108,-0.073778096557386,-0.272225152057952,0.124560852348986,0.7645,0.4105,Undetermined,0.998639665895471,0,Number of children,Reproductive
+Observed data only,surgical_menopause,ace_language,105,108,-0.335870371522108,-0.759221381466131,0.0951635797940486,0.941,0.864,Plausible,0.999248831795989,0,Surgical menopause,Reproductive
+Observed data only,hormone_therapy,ace_language,101,104,0.222502259017203,-0.259124212876399,0.671773246788407,0.822,0.6875,Tendency,1.00027519144257,0,Hormone therapy (ever),Reproductive
+Observed data only,estradiol,ace_visuospatial,73,75,-0.104058813653859,-0.335407211185543,0.115082181991034,0.809,0.5115,Tendency,0.998526162560925,0,Estradiol,Laboratory
+Observed data only,bdnf,ace_visuospatial,79,82,0.237738006668402,0.0358790398173261,0.437456601678334,0.988,0.901,Probable,0.999699373503093,0,BDNF,Laboratory
+Observed data only,neurogranin,ace_visuospatial,29,31,-0.123973740731319,-0.400130096005064,0.167545975604937,0.818,0.5715,Tendency,1.00122490364622,0,Neurogranin,Laboratory
+Observed data only,crp,ace_visuospatial,60,61,0.066263821046515,-0.158430309175607,0.288480984436642,0.722,0.392,Undetermined,1.00067393988978,0,C-reactive protein,Laboratory
+Observed data only,cortisol,ace_visuospatial,50,50,0.108646955661515,-0.0237509708068065,0.284496832940532,0.945,0.5465,Plausible,1.00019579516198,0,Cortisol,Laboratory
+Observed data only,amylase,ace_visuospatial,58,58,0.0578797509995012,-0.0838096219645412,0.203777005207678,0.792,0.2815,Undetermined,0.999136003066871,0,Amylase,Laboratory
+Observed data only,hemoglobin,ace_visuospatial,106,109,0.0866978915914911,-0.115864289545594,0.270133125454158,0.81,0.4455,Tendency,1.00166040475945,0,Hemoglobin,Laboratory
+Observed data only,wbc,ace_visuospatial,106,109,0.00636074073320001,-0.19441069809037,0.207592761266072,0.5255,0.174,Undetermined,1.00237259142529,0,White blood cells,Laboratory
+Observed data only,glr,ace_visuospatial,106,109,-0.0179482766928262,-0.204704718280225,0.182332470658001,0.568,0.191,Undetermined,0.999956956561587,0,Granulocyte-lymphocyte ratio,Laboratory
+Observed data only,platelets,ace_visuospatial,106,109,-0.0117759027606463,-0.226208111301611,0.199356790786454,0.541,0.2195,Undetermined,1.00138972432815,0,Platelets,Laboratory
+Observed data only,age_menarche,ace_visuospatial,105,108,0.0172479287091506,-0.164601383688507,0.206283029345679,0.575,0.189,Undetermined,0.999244017558058,0,Age at menarche,Reproductive
+Observed data only,age_last_period,ace_visuospatial,105,107,0.14101133802873,-0.0469359094758714,0.336778467668905,0.9265,0.6655,Plausible,0.999859810660394,0,Age at last period,Reproductive
+Observed data only,reproductive_span,ace_visuospatial,105,107,0.134884972539326,-0.0618631331405477,0.31195072121729,0.9215,0.655,Plausible,0.999357375820253,0,Reproductive span,Reproductive
+Observed data only,children,ace_visuospatial,105,108,-0.0955195334676183,-0.296395670769111,0.10687015434345,0.8425,0.4835,Tendency,1.00153106583865,0,Number of children,Reproductive
+Observed data only,surgical_menopause,ace_visuospatial,105,108,-0.15082182103825,-0.583323371026784,0.257832333844983,0.762,0.5845,Undetermined,0.999600514945304,0,Surgical menopause,Reproductive
+Observed data only,hormone_therapy,ace_visuospatial,101,104,0.0305715287452046,-0.405261190117594,0.498886760484046,0.55,0.382,Undetermined,1.00152844457176,0,Hormone therapy (ever),Reproductive
+Full battery only,estradiol,ace_total,58,30,-0.0494014682666532,-0.302405228173776,0.204238994197984,0.6509,0.3475,Undetermined,1.00147514612503,0,Estradiol,Laboratory
+Full battery only,bdnf,ace_total,58,39,0.00103907403644888,-0.255553925565896,0.275048847784237,0.5029,0.2357,Undetermined,1.001699254624,0,BDNF,Laboratory
+Full battery only,crp,ace_total,58,42,0.056717347248371,-0.217349399226333,0.319072722559652,0.6544,0.3756,Undetermined,1.00802951631956,0,C-reactive protein,Laboratory
+Full battery only,cortisol,ace_total,58,48,0.0407072191136372,-0.175525657198778,0.26102497709582,0.6442,0.2927,Undetermined,1.00354259414325,0,Cortisol,Laboratory
+Full battery only,amylase,ace_total,58,57,0.0378465396210867,-0.179874737456941,0.281990361037621,0.6336,0.2957,Undetermined,1.00513801237056,0,Amylase,Laboratory
+Full battery only,hemoglobin,ace_total,58,58,0.0225864286202809,-0.1950891178082,0.234986899416093,0.5833,0.2372,Undetermined,1.02274117214749,0,Hemoglobin,Laboratory
+Full battery only,wbc,ace_total,58,58,-0.0306997432946877,-0.239552589052609,0.180568519114581,0.6112,0.2525,Undetermined,1.00348449992962,0,White blood cells,Laboratory
+Full battery only,glr,ace_total,58,58,-0.113478021393931,-0.334782240558296,0.111582641386262,0.8403,0.5476,Tendency,1.00729237174585,0,Granulocyte-lymphocyte ratio,Laboratory
+Full battery only,platelets,ace_total,58,58,-0.0151262949569563,-0.225921181891225,0.209343641931755,0.5601,0.2053,Undetermined,1.00417571567694,0,Platelets,Laboratory
+Full battery only,age_menarche,ace_total,58,57,-0.0930410078276141,-0.306435915161737,0.13155171255465,0.7966,0.4756,Undetermined,1.00458164910736,0,Age at menarche,Reproductive
+Full battery only,age_last_period,ace_total,58,57,0.0241005680028659,-0.211285548707756,0.262452480306067,0.5808,0.2655,Undetermined,1.00802063731182,0,Age at last period,Reproductive
+Full battery only,reproductive_span,ace_total,58,57,0.0556817439086503,-0.17551602726564,0.292881894320032,0.6831,0.3531,Undetermined,1.00827598614394,0,Reproductive span,Reproductive
+Full battery only,children,ace_total,58,57,0.00269443409346108,-0.225553808742105,0.209073615865656,0.5122,0.1706,Undetermined,1.00748373408371,0,Number of children,Reproductive
+Full battery only,surgical_menopause,ace_total,58,57,-0.118176571424583,-0.716856087264583,0.506002772941771,0.6431,0.5228,Undetermined,1.00740785982349,0,Surgical menopause,Reproductive
+Full battery only,hormone_therapy,ace_total,58,57,-0.0781218014065699,-0.598512150908992,0.427574100092082,0.6171,0.4643,Undetermined,1.02467042217218,0,Hormone therapy (ever),Reproductive
+Full battery only,estradiol,ace_attention,58,30,0.00531714934945406,-0.291673437350613,0.337315019837841,0.5138,0.2979,Undetermined,1.00632475371056,0,Estradiol,Laboratory
+Full battery only,bdnf,ace_attention,58,39,-0.0411506675751265,-0.319452544677852,0.24018755072931,0.6142,0.3395,Undetermined,1.0040807981221,0,BDNF,Laboratory
+Full battery only,crp,ace_attention,58,42,0.0238131586641746,-0.263986716365991,0.303948768313429,0.5677,0.2931,Undetermined,1.00318116780738,0,C-reactive protein,Laboratory
+Full battery only,cortisol,ace_attention,58,48,-0.0855430263795122,-0.335681380091775,0.166562572582978,0.7537,0.4518,Undetermined,1.00742939639585,0,Cortisol,Laboratory
+Full battery only,amylase,ace_attention,58,57,0.423555902093674,0.190321665272685,0.655143466203062,0.9996,0.9956,Very probable,1.00521193679252,0,Amylase,Laboratory
+Full battery only,hemoglobin,ace_attention,58,58,-0.140391718153524,-0.40592876277936,0.121324531878787,0.8571,0.6225,Tendency,1.00666336640635,0,Hemoglobin,Laboratory
+Full battery only,wbc,ace_attention,58,58,-0.151007673972628,-0.397448622762147,0.101808287814788,0.8808,0.6532,Tendency,1.00395096654893,0,White blood cells,Laboratory
+Full battery only,glr,ace_attention,58,58,-0.150400394457868,-0.391562351174392,0.0959683199704109,0.8897,0.664,Tendency,1.00818247209082,0,Granulocyte-lymphocyte ratio,Laboratory
+Full battery only,platelets,ace_attention,58,58,-0.0134328462653708,-0.269496798392945,0.253634359607126,0.5434,0.2563,Undetermined,1.00371496824552,0,Platelets,Laboratory
+Full battery only,age_menarche,ace_attention,58,57,0.165734780095624,-0.0885118117065735,0.417127803747471,0.8982,0.6953,Tendency,1.00376359994774,0,Age at menarche,Reproductive
+Full battery only,age_last_period,ace_attention,58,57,0.100123725542365,-0.146672146187839,0.351631056522992,0.7854,0.5003,Undetermined,1.00273892966619,0,Age at last period,Reproductive
+Full battery only,reproductive_span,ace_attention,58,57,0.0588870266095819,-0.189789551687979,0.306433957358657,0.6787,0.3756,Undetermined,1.00588209985288,0,Reproductive span,Reproductive
+Full battery only,children,ace_attention,58,57,0.0568280873848593,-0.197156825586077,0.304094395054199,0.6727,0.364,Undetermined,1.00269488637717,0,Number of children,Reproductive
+Full battery only,surgical_menopause,ace_attention,58,57,0.0641648143822176,-0.582042480202644,0.703730818107471,0.5777,0.4576,Undetermined,1.01808904413039,0,Surgical menopause,Reproductive
+Full battery only,hormone_therapy,ace_attention,58,57,-0.0732024204555562,-0.633695248577743,0.506235911361645,0.5961,0.4639,Undetermined,1.00938154270107,0,Hormone therapy (ever),Reproductive
+Full battery only,estradiol,ace_memory,58,30,-0.049264393394124,-0.344733654394023,0.245650988684842,0.6181,0.3749,Undetermined,1.00467484624157,0,Estradiol,Laboratory
+Full battery only,bdnf,ace_memory,58,39,0.0431086528652825,-0.223373076321571,0.328254220787926,0.627,0.3525,Undetermined,1.00826833852391,0,BDNF,Laboratory
+Full battery only,crp,ace_memory,58,42,0.00579385368753828,-0.306478444259849,0.328552444992289,0.5149,0.2903,Undetermined,1.00697884171702,0,C-reactive protein,Laboratory
+Full battery only,cortisol,ace_memory,58,48,-0.00426107763279966,-0.264746412228783,0.254262841374916,0.5115,0.2351,Undetermined,1.00528454361894,0,Cortisol,Laboratory
+Full battery only,amylase,ace_memory,58,57,0.120450622025924,-0.127355679473765,0.381920783919755,0.8213,0.5602,Tendency,1.00462017167879,0,Amylase,Laboratory
+Full battery only,hemoglobin,ace_memory,58,58,-0.0318007410783652,-0.286277172330749,0.227847363945172,0.5969,0.2995,Undetermined,1.00533058289032,0,Hemoglobin,Laboratory
+Full battery only,wbc,ace_memory,58,58,0.0102399391642864,-0.260162795192644,0.267884646116555,0.5283,0.2488,Undetermined,1.00573018252739,0,White blood cells,Laboratory
+Full battery only,glr,ace_memory,58,58,0.0025276202129322,-0.258735653662234,0.258941432037078,0.5063,0.2237,Undetermined,1.0059440214214,0,Granulocyte-lymphocyte ratio,Laboratory
+Full battery only,platelets,ace_memory,58,58,0.0350435606117866,-0.224139988210242,0.29445138582535,0.6072,0.3042,Undetermined,1.00804053458353,0,Platelets,Laboratory
+Full battery only,age_menarche,ace_memory,58,57,-0.148284718129144,-0.375734307613815,0.098227558202361,0.8877,0.6604,Tendency,1.00552418677382,0,Age at menarche,Reproductive
+Full battery only,age_last_period,ace_memory,58,57,0.00726688875269525,-0.244984556165119,0.258509852181515,0.5229,0.2409,Undetermined,1.00810559644403,0,Age at last period,Reproductive
+Full battery only,reproductive_span,ace_memory,58,57,0.0482144086726515,-0.198399469044581,0.296632860739661,0.653,0.3366,Undetermined,1.00527859650053,0,Reproductive span,Reproductive
+Full battery only,children,ace_memory,58,57,-0.0281468007808779,-0.268373540700336,0.219532366082551,0.5948,0.267,Undetermined,1.01114552317198,0,Number of children,Reproductive
+Full battery only,surgical_menopause,ace_memory,58,57,-0.131347450488654,-0.763748104526882,0.499828832641565,0.6561,0.5393,Undetermined,1.00240121105165,0,Surgical menopause,Reproductive
+Full battery only,hormone_therapy,ace_memory,58,57,-0.0501401411535623,-0.593457471552409,0.510806052138392,0.5719,0.4305,Undetermined,1.01995351466786,0,Hormone therapy (ever),Reproductive
+Full battery only,estradiol,ace_fluency,58,30,-0.13065291328092,-0.407415314209789,0.168124413456767,0.8022,0.5821,Tendency,1.00222344349332,0,Estradiol,Laboratory
+Full battery only,bdnf,ace_fluency,58,39,0.030937611381403,-0.253313513511481,0.322823263425215,0.5891,0.317,Undetermined,1.0158269514562,0,BDNF,Laboratory
+Full battery only,crp,ace_fluency,58,42,0.00680082191822634,-0.263885540691039,0.290804474312362,0.5207,0.2563,Undetermined,1.0028986750033,0,C-reactive protein,Laboratory
+Full battery only,cortisol,ace_fluency,58,48,0.0275599279750037,-0.229196369422277,0.288772959027757,0.586,0.2896,Undetermined,1.00183844272509,0,Cortisol,Laboratory
+Full battery only,amylase,ace_fluency,58,57,-0.10684946246507,-0.359525508915542,0.160544482080729,0.7822,0.5216,Undetermined,1.00263992914205,0,Amylase,Laboratory
+Full battery only,hemoglobin,ace_fluency,58,58,0.136908130982268,-0.13026322536954,0.402514554436425,0.8466,0.6093,Tendency,1.00418770876823,0,Hemoglobin,Laboratory
+Full battery only,wbc,ace_fluency,58,58,0.0187612793265652,-0.239206726206279,0.277504629881348,0.5576,0.2661,Undetermined,1.00546276502861,0,White blood cells,Laboratory
+Full battery only,glr,ace_fluency,58,58,-0.117546671275886,-0.368370339619962,0.134665401218962,0.8215,0.5534,Tendency,1.00476088008721,0,Granulocyte-lymphocyte ratio,Laboratory
+Full battery only,platelets,ace_fluency,58,58,0.04762821620629,-0.213723267028196,0.307332505570205,0.6419,0.3409,Undetermined,1.02250085299599,0,Platelets,Laboratory
+Full battery only,age_menarche,ace_fluency,58,57,-0.120435368881289,-0.362926192908591,0.133649425965213,0.8264,0.567,Tendency,1.01219416059247,0,Age at menarche,Reproductive
+Full battery only,age_last_period,ace_fluency,58,57,0.202274293910612,-0.0525214664962265,0.449978224984825,0.9432,0.7894,Plausible,1.00147300124514,0,Age at last period,Reproductive
+Full battery only,reproductive_span,ace_fluency,58,57,0.232680302051633,-0.0022818471225415,0.464412298506706,0.9738,0.8615,Probable,1.0067875444145,0,Reproductive span,Reproductive
+Full battery only,children,ace_fluency,58,57,0.0330879797419522,-0.230576035799413,0.283379806025633,0.5995,0.3014,Undetermined,1.00262563193842,0,Number of children,Reproductive
+Full battery only,surgical_menopause,ace_fluency,58,57,0.0407343157975514,-0.612097252890269,0.728107802769069,0.5502,0.4309,Undetermined,1.00230163764373,0,Surgical menopause,Reproductive
+Full battery only,hormone_therapy,ace_fluency,58,57,-0.233773863112158,-0.824280956046912,0.358409765726276,0.7827,0.6734,Undetermined,1.00735115460519,0,Hormone therapy (ever),Reproductive
+Full battery only,estradiol,ace_language,58,30,0.0400402435907734,-0.198476579178107,0.295674578248218,0.6283,0.3162,Undetermined,1.00858125905975,0,Estradiol,Laboratory
+Full battery only,bdnf,ace_language,58,39,0.0010556219101746,-0.229044495801246,0.295038687947239,0.5038,0.2212,Undetermined,1.01773072758379,0,BDNF,Laboratory
+Full battery only,crp,ace_language,58,42,0.0420888078477322,-0.18021875236202,0.282507965689022,0.6535,0.2974,Undetermined,1.00882457746298,0,C-reactive protein,Laboratory
+Full battery only,cortisol,ace_language,58,48,0.128964793260318,-0.0621464152213254,0.331510612558417,0.9035,0.6166,Plausible,1.01289965358797,0,Cortisol,Laboratory
+Full battery only,amylase,ace_language,58,57,-0.258604821140067,-0.481991223291256,-0.0251431539842014,0.9851,0.9114,Probable,1.00572107749279,0,Amylase,Laboratory
+Full battery only,hemoglobin,ace_language,58,58,0.0840502005120592,-0.129790687578476,0.320643502794185,0.7771,0.4436,Undetermined,1.02735899322583,0,Hemoglobin,Laboratory
+Full battery only,wbc,ace_language,58,58,0.0420377215557106,-0.155971941458863,0.254359312543668,0.668,0.2883,Undetermined,1.01006769087504,0,White blood cells,Laboratory
+Full battery only,glr,ace_language,58,58,-0.0896456574720941,-0.291429045588954,0.10191377549002,0.826,0.4565,Tendency,1.01342127519431,0,Granulocyte-lymphocyte ratio,Laboratory
+Full battery only,platelets,ace_language,58,58,0.0103251351838715,-0.193350164500577,0.248460907612554,0.5363,0.2117,Undetermined,1.00684327599097,0,Platelets,Laboratory
+Full battery only,age_menarche,ace_language,58,57,-0.0734010844267368,-0.28053450921338,0.145610010562032,0.7472,0.4029,Undetermined,1.01187320791801,0,Age at menarche,Reproductive
+Full battery only,age_last_period,ace_language,58,57,-0.106512151628035,-0.301912573525537,0.0951713708764158,0.86,0.5265,Tendency,1.01714370076176,0,Age at last period,Reproductive
+Full battery only,reproductive_span,ace_language,58,57,-0.086845473001073,-0.275524288001677,0.101871278388526,0.8265,0.4428,Tendency,1.00545106483023,0,Reproductive span,Reproductive
+Full battery only,children,ace_language,58,57,0.0383740130355101,-0.158114396919958,0.239105381955805,0.6598,0.2576,Undetermined,1.00598258178368,0,Number of children,Reproductive
+Full battery only,surgical_menopause,ace_language,58,57,-0.192882414397014,-0.696806597946711,0.335983488652753,0.7694,0.6394,Undetermined,1.01182876237233,0,Surgical menopause,Reproductive
+Full battery only,hormone_therapy,ace_language,58,57,0.0708295887803597,-0.421670733972605,0.5382305532862,0.6154,0.4522,Undetermined,1.0147240814692,0,Hormone therapy (ever),Reproductive
+Full battery only,estradiol,ace_visuospatial,58,30,0.028427819724939,-0.178616150818628,0.164010983009631,0.6406,0.1641,Undetermined,1.02258503428997,0,Estradiol,Laboratory
+Full battery only,bdnf,ace_visuospatial,58,39,0.0103121791438672,-0.106038529810171,0.134605067841226,0.5748,0.0717,Undetermined,1.00933205394236,0,BDNF,Laboratory
+Full battery only,crp,ace_visuospatial,58,42,-0.027838092117062,-0.179744022217599,0.13976989609541,0.6366,0.174,Undetermined,1.01118081479905,0,C-reactive protein,Laboratory
+Full battery only,cortisol,ace_visuospatial,58,48,0.0663934730097645,-0.0273414336485015,0.186876880755381,0.9231,0.2519,Plausible,1.01577488201447,0,Cortisol,Laboratory
+Full battery only,amylase,ace_visuospatial,58,57,0.053502376094458,-0.0807980784985817,0.193407310003812,0.7908,0.2442,Undetermined,1.01168655688694,0,Amylase,Laboratory
+Full battery only,hemoglobin,ace_visuospatial,58,58,-0.0431971905276827,-0.160453397174219,0.0724966250190854,0.7926,0.152,Undetermined,1.01143965498345,0,Hemoglobin,Laboratory
+Full battery only,wbc,ace_visuospatial,58,58,-0.00824940325652953,-0.154154865418028,0.110871626991656,0.5531,0.0857,Undetermined,1.01365647640326,0,White blood cells,Laboratory
+Full battery only,glr,ace_visuospatial,58,58,-0.0467481662580979,-0.193048891828954,0.0701444565357927,0.7762,0.2133,Undetermined,1.01406059478564,0,Granulocyte-lymphocyte ratio,Laboratory
+Full battery only,platelets,ace_visuospatial,58,58,0.00972171242977901,-0.137935660782501,0.163981316438643,0.5519,0.1152,Undetermined,1.01740712672619,0,Platelets,Laboratory
+Full battery only,age_menarche,ace_visuospatial,58,57,0.0102661171251724,-0.119790340609194,0.146149006192463,0.5686,0.0826,Undetermined,1.00708498804451,0,Age at menarche,Reproductive
+Full battery only,age_last_period,ace_visuospatial,58,57,0.0177764215726566,-0.104444777093337,0.128332641935668,0.6308,0.0655,Undetermined,1.01635076794843,0,Age at last period,Reproductive
+Full battery only,reproductive_span,ace_visuospatial,58,57,0.0137777769398651,-0.106382089231226,0.11676476085622,0.6045,0.0478,Undetermined,1.00833710507542,0,Reproductive span,Reproductive
+Full battery only,children,ace_visuospatial,58,57,-0.0115090031266242,-0.122611337495802,0.104430982014226,0.5963,0.048,Undetermined,1.01557171248202,0,Number of children,Reproductive
+Full battery only,surgical_menopause,ace_visuospatial,58,57,-0.0937178461070964,-0.401656675725137,0.258000988945504,0.7153,0.4846,Undetermined,1.01015681725482,0,Surgical menopause,Reproductive
+Full battery only,hormone_therapy,ace_visuospatial,58,57,-0.151583206237913,-0.434500245984525,0.138501602657809,0.8536,0.6445,Tendency,1.02667700286545,0,Hormone therapy (ever),Reproductive

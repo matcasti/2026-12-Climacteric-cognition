@@ -1,0 +1,30 @@
+# R and RStudio
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.httr-oauth
+
+# System and Office temporary files
+.DS_Store
+~$*
+
+# Quarto cache and scratch files
+.quarto/
+**/*.quarto_ipynb
+*_files/
+
+# Raw data, crosswalk and given names hold direct identifiers: never versioned
+data-raw/*
+!data-raw/prep-data.R
+
+# De-identified, but still individual health records
+data/*
+!data/README.md
+
+# Compiled Stan model
+R/*.rds
+
+# Draft with working notes: delete this line to share the manuscript
+manuscript/
+.quarto
