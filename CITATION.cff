@@ -9,6 +9,7 @@ abstract: >-
 authors:
   - family-names: Uribe-Ojeda
     given-names: Atenea
+    affiliation: "Escuela de Medicina, Universidad de Magallanes, Punta Arenas, Chile"
   - family-names: Castillo-Aguilar
     given-names: Matías
     orcid: "https://orcid.org/0000-0001-7291-247X"
